@@ -7,11 +7,11 @@ class Talking extends Phaser.Scene {
         // dialog constants
         this.DBOX_X = 0			        // dialog box x-position
         this.DBOX_Y = 400			    // dialog box y-position
-        this.DBOX_FONT = 'gem_font'	    // dialog box font key 
+        this.DBOX_FONT = 'vintage_machine_font' // dialog box font key 
 
         this.TEXT_X = 50			    // text w/in dialog box x-position
         this.TEXT_Y = 445			    // text w/in dialog box y-position
-        this.TEXT_SIZE = 24		        // text font size (in pixels)
+        this.TEXT_SIZE = 30		        // text font size (in pixels)
         this.TEXT_MAX_WIDTH = 715	    // max width of text within box
 
         this.NEXT_TEXT = '[SPACE]'	    // text to display for next prompt
@@ -56,6 +56,8 @@ class Talking extends Phaser.Scene {
         this.lysander.speakerXOffset = 120
         this.philostrate = this.add.sprite(this.OFFSCREEN_X, this.DBOX_Y+8, 'philostrate')
         this.philostrate.speakerXOffset = 160
+        this.madeline_celeste = this.add.sprite(this.OFFSCREEN_X, this.DBOX_Y+8, 'madeline_celeste')
+        this.madeline_celeste.speakerXOffset = 160
 
         // add dialog box sprite
         this.dialogbox = this.add.sprite(this.DBOX_X, this.DBOX_Y, 'dialogbox').setOrigin(0)

@@ -10,9 +10,20 @@
 			"dialog" : "Pat, pat. And here's a marvels convenient place for our rehearsal.",
 			"newSpeaker": "true"
 		},
+		{
+			"speaker" : "madeline_celeste",
+			"dialog" : "Where on earth am I??",
+			"newSpeaker" : "true"
+		},
+		{
+			"speaker" : "snout",
+			"dialog" : "Well I'm here, but I missed my cue.",
+			"newSpeaker" : "true"
+		},
 		{	
 			"speaker" : "quince",
-			"dialog" : "This green plot shall be our stage, this hawthorn brake our tiring-house, and we will do it in action as we will do it before the Duke."
+			"dialog" : "This green plot shall be our stage, this hawthorn brake our tiring-house, and we will do it in action as we will do it before the Duke.",
+			"newSpeaker" : "true"
 		},
 		{	
 			"speaker" : "bottom",
